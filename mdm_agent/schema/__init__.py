@@ -1,0 +1,1 @@
+"""Schema definitions for MDM VEE Agent.""" 
